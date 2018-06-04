@@ -9,4 +9,4 @@ Professor: Yugyung Lee
 Technical Partner: Name: Aditya Soman  
 Class ID: 21  
 Email: aditya.soman@mail.umkc.edu  
-GitHub
+[GitHub](https://github.com/adityasomann/Big-Data-Programming)
