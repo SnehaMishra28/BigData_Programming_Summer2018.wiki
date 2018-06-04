@@ -9,4 +9,23 @@ Professor: Yugyung Lee
 Technical Partner: Name: Aditya Soman  
 Class ID: 21  
 Email: aditya.soman@mail.umkc.edu  
-[GitHub](https://github.com/adityasomann/Big-Data-Programming)
+[GitHub](https://github.com/adityasomann/Big-Data-Programming)  
+
+Install Cassandra in out System:
+
+
+By default the Cassandra data files are stored at:
+/usr/local/var/lib/cassandra/
+
+
+Cassandra can also be started manually in terminal by running:
+/usr/local/opt/cassandra/bin/cassandra
+
+
+The data by default is stored at:
+/usr/local/var/lib/cassandra
+
+
+References:
+1. http://codefoundries.com/developer/cassandra/cassandra-installation-mac.html
+1. https://gist.github.com/hkhamm/a9a2b45dd749e5d3b3ae
