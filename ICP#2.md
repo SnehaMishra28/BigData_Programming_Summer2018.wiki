@@ -41,6 +41,9 @@ Understanding Map-Reduce Functionality.
 ### Update the configurations  
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%232/Documents/configuration.png)
 
+### Input file used
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%232/Documents/input.png)  
+
 ### Output Count for Odd Even Count 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%232/Documents/output1.png)
 
