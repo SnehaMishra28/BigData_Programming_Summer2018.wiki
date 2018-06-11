@@ -26,10 +26,10 @@ Understanding Map-Reduce Functionality.
  
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%232/Documents/installHadoop2.png)
 
-###Start Hadoop
+### Start Hadoop
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%232/Documents/startHadoop.png)
 
-###Stop Hadoop
+### Stop Hadoop
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%232/Documents/stopHadoop.png)
  
 
