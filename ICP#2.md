@@ -21,19 +21,33 @@ Understanding Map-Reduce Functionality.
 
 # Steps  
 ## Step 1: Install the Softwares  
-
-### Install Hadoop
+### Install Hadoop and IntelliJ
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%232/Documents/installHadoop1.png)
  
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%232/Documents/installHadoop2.png)
 
-### Install IntelliJ
+###Start Hadoop
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%232/Documents/startHadoop.png)
+
+###Stop Hadoop
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%232/Documents/stopHadoop.png)
  
 
 ## Step 2: Run the updated code for Odd Even Count
 ### Updated Code for Odd Even Count
-
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%232/Documents/code1.png)
 
 # Results 
+### Update the configurations  
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%232/Documents/configuration.png)
+
 ### Output Count for Odd Even Count 
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%232/Documents/output1.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%232/Documents/output2.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%232/Documents/output3.png)
+
 
 # References:
 https://gist.github.com/viecode09/ad56b09bea4da59b4240d45b666321cf
