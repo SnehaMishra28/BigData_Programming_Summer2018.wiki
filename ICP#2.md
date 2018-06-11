@@ -13,7 +13,7 @@ Email: aditya.soman@mail.umkc.edu
 [GitHub](https://github.com/adityasomann/Big-Data-Programming)  
 
 # Objective  
-Understanding Map reduce Functionality.
+Understanding Map-Reduce Functionality.
 
 # Features  
 1. No SQL Systems.  
@@ -43,34 +43,6 @@ The data by default is stored at:
 
 ### Start the Cassandra query language (cqlsh)
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%231/Documents/cqlsh.png)
-
-## Step 2: Using/ Creating a KEYSPACE
-### Using the created KEYSPACE
-![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%231/Documents/Screen%20Shot%202018-06-04%20at%207.19.49%20PM.png)
-
-### Create a TABLE in the same selected KEYSPACE
-![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%231/Documents/createTable.png) 
-
-## Step 3: Perform different queries on the created TABLE with the output
-### 1. List the empno, ename, jobtitle and hiredate of employee from the employee table.
-![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%231/Documents/1.png)
-
-### 2.List the name,salary of the employees who are clerks.
-![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%231/Documents/2.png)
-
-### 3.List the name,job,salary of every employee joined on ‘december 17,1980’.
-![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%231/Documents/3.png)
-
-### 4.List name and annual salary of all the employees.
-![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%231/Documents/4.png)
-
-### 5.List the department name & deptno for departments having deptno.>=20
-![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%231/Documents/5.png)
-
-### 6.Display employees’ names, salary and manager values of those employees whose salary is 500 from EMP table using SELECT statement.
-![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%231/Documents/6.png)
-
-### 7.Write a query that displays enames with first letter capitalized and all other letters in lowercase and length of enames whose enames start with J, A or N.
 
 
 # Results 
