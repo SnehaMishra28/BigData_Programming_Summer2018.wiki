@@ -39,3 +39,4 @@ Understanding Map-Reduce Functionality with Use Cases.
 
 
 # References:
+https://lendap.wordpress.com/2015/02/16/matrix-multiplication-with-mapreduce/
