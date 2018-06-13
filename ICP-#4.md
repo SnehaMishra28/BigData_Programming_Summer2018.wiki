@@ -1,5 +1,7 @@
 This is the landing page for my ICP#4.  
 
+Team: 12  
+
 Name: Sneha Mishra  
 Class ID: 11  
 Email: smccr@mail.umkc.edu  
@@ -20,23 +22,13 @@ Understanding Map-Reduce Functionality with Use Cases.
 1. Calculate Odd and Even count for given input file.  
 
 # Steps  
-## Step 1: Install the Softwares  
+## Step 1: Install the HBase Software  
 
-
-
-## Step 2: Run the code for Odd Even Count
-### Updated Code for Odd Even Count
-![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%232/Documents/code1.png)
 
 # Results 
 ### Update the configurations  
 
 
-### Input file used
-
-
-### Output Count for Odd Even Count 
-
-
 # References:
-https://lendap.wordpress.com/2015/02/16/matrix-multiplication-with-mapreduce/
+https://github.com/hixiaoxi/hixiaoxi.github.io/wiki/Installing-HBase-on-Mac-OS-X-(10.8)
+https://hbase.apache.org/book.html#_introduction
