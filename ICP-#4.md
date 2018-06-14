@@ -30,5 +30,6 @@ Understanding Map-Reduce Functionality with Use Cases.
 
 
 # References:
-https://github.com/hixiaoxi/hixiaoxi.github.io/wiki/Installing-HBase-on-Mac-OS-X-(10.8)
-https://hbase.apache.org/book.html#_introduction
+1. https://github.com/hixiaoxi/hixiaoxi.github.io/wiki/Installing-HBase-on-Mac-OS-X-(10.8)
+1. https://hbase.apache.org/book.html#_introduction
+1. https://learnhbase.wordpress.com/2013/03/02/hbase-shell-commands/
