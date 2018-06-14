@@ -31,35 +31,35 @@ Introduction of HBase, a Column Based No SQL Tool.
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%234/Documents/startHbase.png)
 
 ## Step 2: Create Table  
-1. ### Use Case 1: Locations   
+### Use Case 1: Locations   
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%234/Documents/location.png)
 
-1. ### Use Case 2: Student Courses   
+### Use Case 2: Student Courses   
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%234/Documents/studentCourse.png)
 
-1. ### Use Case 3: User–Action   
+### Use Case 3: User–Action   
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%234/Documents/userAction.png)
 
-1. ### Use Case 4: User–Friends   
+### Use Case 4: User–Friends   
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%234/Documents/userFriend.png)
 
-1. ### Use Case 5: Access Log  
+### Use Case 5: Access Log  
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%234/Documents/accessLog.png)
 
 
 ## Step 2: Construct queries on the created Tables     
-1. ### General HBase shell commands:   
+### 1. General HBase shell commands:   
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%234/Documents/general1.png)
 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%234/Documents/general2.png)
 
-1. ### Tables Management commands:   
+### 2. Tables Management commands:   
 
 
-1. ### Data Manipulation commands:   
+### 3. Data Manipulation commands:   
 
 
-1. ### HBase surgery tools:  
+### 4. HBase surgery tools:  
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%234/Documents/surgeryCommands.png)
 
 # References:
