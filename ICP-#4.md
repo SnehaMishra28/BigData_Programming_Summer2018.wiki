@@ -48,18 +48,21 @@ Introduction of HBase, a Column Based No SQL Tool.
 
 
 ## Step 2: Construct queries on the created Tables     
-### 1. General HBase shell commands:   
+### 1. General HBase shell commands (like List, status, whoami):    
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%234/Documents/general1.png)
 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%234/Documents/general2.png)
 
-### 2. Tables Management commands:   
+### 2. Tables Management commands (like alter, describe, disable, drop):    
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%234/Documents/alterDescribe.png) 
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%234/Documents/disableDrop.png)
+
+### 3. Data Manipulation commands (like put, scan):   
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%234/Documents/putScan.png)
 
 
-### 3. Data Manipulation commands:   
-
-
-### 4. HBase surgery tools:  
+### 4. HBase surgery tools (balancer, balance_switch):  
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%234/Documents/surgeryCommands.png)
 
 # References:
