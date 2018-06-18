@@ -36,7 +36,7 @@ These use cases were discussed in Lecture 1: Cassandra.
 
 
 # Solution 2    
-## Use Case: Finding Facebook common friends    
+## Use Case: Facebook Messaging - inbox/ term search    
 
 
 # References  
