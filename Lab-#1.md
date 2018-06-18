@@ -49,6 +49,8 @@ Email: aditya.soman@mail.umkc.edu
 ### Output File
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/8.png)
 
+### MapReduce Diagram
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/MapReduceDiagram.png)
 
 # Question 2    
 Consider one of the use cases from the below link:  
