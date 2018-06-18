@@ -12,7 +12,7 @@ Class ID: 19
 Email: aditya.soman@mail.umkc.edu  
 [GitHub](https://github.com/adityasomann/Big-Data-Programming/wiki/Lab-1)  
 
-YouTube Link explaining the Lab work can be found [here](https://www.youtube.com/watch?v=5ih-MBgo7SY&feature=youtu.be)  
+YouTube Link explaining the Lab work can be found [here](https://youtu.be/GtXAtZerQuQ)  
 
 The report for the Lab work is  [here](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/Lab%201.docx)
 
