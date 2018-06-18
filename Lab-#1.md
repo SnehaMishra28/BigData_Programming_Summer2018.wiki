@@ -63,10 +63,12 @@ These use cases were discussed in Lecture 1: Cassandra.
 
 # Solution 2    
 ## Use Case: Facebook Messaging - Inbox/ Term Search    
-1. When you login to Facebook and click Messages => "See all messages", you will see a search box... you can search your inbox in there..   
+# Part 1    
+When you login to Facebook and click Messages => "See all messages", you will see a search box... you can search your inbox in there..   
 The basic idea is that you use the user id as the partition key, and then all the information you need for an inbox search will be clustered as rows in that partition. You can then set up multiple tables like this with different types of data clustered in the partition to support different types of searches. Since Cassandra can access a partition in essentially constant time even with millions of users, the system can scale and remain fast as you add nodes and users.   
 
-1. HBase implementation:  
+# Part 2    
+HBase implementation:  
 ## Step 1:  
 ### Create table named 'facebook'  
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/Screen%20Shot%202018-06-18%20at%2012.03.25%20AM.png)
@@ -98,7 +100,8 @@ The basic idea is that you use the user id as the partition key, and then all th
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/getDataInCF1.png)
 
 
-1. Cassandra implementation:  
+# Part 3    
+Cassandra implementation:  
 ## Step 1: Create Keyspace and Table named facebook
 ### The table facebook is created with messages from different Users as columns (user1, user2 etc).
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/createKeySpace%26Table.png)
@@ -125,7 +128,8 @@ The basic idea is that you use the user id as the partition key, and then all th
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/query3Cass.png)
 
 
-1. Comparison of Cassandra and HBase based on the selected use case:  
+# Part 4    
+Comparison of Cassandra and HBase based on the selected use case:  
 
 # References  
 1. https://stackoverflow.com/questions/28130774/how-did-facebook-use-cassandra-for-inbox-search-if-caasandra-has-no-search-capa
