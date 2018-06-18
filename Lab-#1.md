@@ -17,7 +17,7 @@ Email: aditya.soman@mail.umkc.edu
 1. Use Case Based No SQL Comparison    
 
 # Question 1    
-// image will come here  
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/Screen%20Shot%202018-06-17%20at%2010.57.09%20PM.png)
 
   
 # Solution 1   
@@ -41,6 +41,33 @@ These use cases were discussed in Lecture 1: Cassandra.
 The basic idea is that you use the user id as the partition key, and then all the information you need for an inbox search will be clustered as rows in that partition. You can then set up multiple tables like this with different types of data clustered in the partition to support different types of searches. Since Cassandra can access a partition in essentially constant time even with millions of users, the system can scale and remain fast as you add nodes and users.   
 
 1. HBase implementation:  
+Step 1:  
+Create table named 'facebook'  
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/Screen%20Shot%202018-06-18%20at%2012.03.25%20AM.png)
+
+Empty Table
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/createdTable.png)
+
+Update table (put values and alter columns)
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/updateTable.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/table.png)
+
+Describe Table details
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/facebookTable.png)
+
+Step 2: Queries  
+Query 1:
+
+
+Query 2:
+
+
+Query 3:
+
+
+Query 4:
+
 
 
 1. Cassandra implementation:  
@@ -49,10 +76,10 @@ The basic idea is that you use the user id as the partition key, and then all th
 1. Comparison of Cassandra and HBase based on the selected use case:  
 
 # References  
-https://stackoverflow.com/questions/28130774/how-did-facebook-use-cassandra-for-inbox-search-if-caasandra-has-no-search-capa
-https://www.quora.com/What-is-inbox-search-on-Facebook
-http://highscalability.com/blog/2010/11/16/facebooks-new-real-time-messaging-system-hbase-to-store-135.html
-http://horicky.blogspot.com/2010/10/bigtable-model-with-cassandra-and-hbase.html
-https://learnhbase.wordpress.com/2013/03/02/hbase-shell-commands/
-https://drill.apache.org/docs/querying-hbase/
-https://acadgild.com/blog/different-types-of-filters-in-hbase-shell
+1. https://stackoverflow.com/questions/28130774/how-did-facebook-use-cassandra-for-inbox-search-if-caasandra-has-no-search-capa
+1. https://www.quora.com/What-is-inbox-search-on-Facebook
+1. http://highscalability.com/blog/2010/11/16/facebooks-new-real-time-messaging-system-hbase-to-store-135.html
+1. http://horicky.blogspot.com/2010/10/bigtable-model-with-cassandra-and-hbase.html
+1. https://learnhbase.wordpress.com/2013/03/02/hbase-shell-commands/
+1. https://drill.apache.org/docs/querying-hbase/
+1. https://acadgild.com/blog/different-types-of-filters-in-hbase-shell
