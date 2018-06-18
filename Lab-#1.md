@@ -1,9 +1,9 @@
 Team: 12  
+Professor: Yugyung Lee  
 
 Name: Sneha Mishra  
 Class ID: 11  
 Email: smccr@mail.umkc.edu  
-Professor: Yugyung Lee  
 [MyGitHub](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/wiki/Lab-%231) 
 
 Technical Partner:  
@@ -37,9 +37,8 @@ These use cases were discussed in Lecture 1: Cassandra.
 
 # Solution 2    
 ## Use Case: Facebook Messaging - Inbox/ Term Search    
-1. When you login to Facebook and click Messages => "See all messages", you will see a search box... you can search your inbox in there..  
-
-The basic idea is that you use the user id as the partition key, and then all the information you need for an inbox search will be clustered as rows in that partition. You can then set up multiple tables like this with different types of data clustered in the partition to support different types of searches. Since Cassandra can access a partition in essentially constant time even with millions of users, the system can scale and remain fast as you add nodes and users.  
+1. When you login to Facebook and click Messages => "See all messages", you will see a search box... you can search your inbox in there..   
+The basic idea is that you use the user id as the partition key, and then all the information you need for an inbox search will be clustered as rows in that partition. You can then set up multiple tables like this with different types of data clustered in the partition to support different types of searches. Since Cassandra can access a partition in essentially constant time even with millions of users, the system can scale and remain fast as you add nodes and users.   
 
 1. HBase implementation:  
 
@@ -50,4 +49,7 @@ The basic idea is that you use the user id as the partition key, and then all th
 1. Comparison of Cassandra and HBase based on the selected use case:  
 
 # References  
-
+https://stackoverflow.com/questions/28130774/how-did-facebook-use-cassandra-for-inbox-search-if-caasandra-has-no-search-capa
+https://www.quora.com/What-is-inbox-search-on-Facebook
+http://highscalability.com/blog/2010/11/16/facebooks-new-real-time-messaging-system-hbase-to-store-135.html
+http://horicky.blogspot.com/2010/10/bigtable-model-with-cassandra-and-hbase.html
