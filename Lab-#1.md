@@ -47,7 +47,7 @@ Email: aditya.soman@mail.umkc.edu
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/7.png)
 
 ### Output File
-![](https://github.com/adityasomann/Big-Data-Programming/wiki/Lab-1)
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/8.png)
 
 
 # Question 2    
