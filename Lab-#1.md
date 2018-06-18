@@ -22,6 +22,32 @@ Email: aditya.soman@mail.umkc.edu
   
 # Solution 1   
 ## Use Case: Finding Facebook common friends    
+### Input File
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/1.png)
+
+### Mapper Class Code 
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/2.png)
+
+### Reducer Class Code 
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/3.png)
+
+### Driver Class Code 
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/4.png)
+
+
+### Execution
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/5.png)
+
+
+### Exit Code 0
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/6.png)
+
+
+### Output Generated
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/7.png)
+
+### Output File
+![](https://github.com/adityasomann/Big-Data-Programming/wiki/Lab-1)
 
 
 # Question 2    
@@ -41,61 +67,61 @@ These use cases were discussed in Lecture 1: Cassandra.
 The basic idea is that you use the user id as the partition key, and then all the information you need for an inbox search will be clustered as rows in that partition. You can then set up multiple tables like this with different types of data clustered in the partition to support different types of searches. Since Cassandra can access a partition in essentially constant time even with millions of users, the system can scale and remain fast as you add nodes and users.   
 
 1. HBase implementation:  
-Step 1:  
-Create table named 'facebook'  
+## Step 1:  
+### Create table named 'facebook'  
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/Screen%20Shot%202018-06-18%20at%2012.03.25%20AM.png)
 
-Empty Table
+### Empty Table
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/createdTable.png)
 
-Update table (put values and alter columns)
+### Update table (put values and alter columns)
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/updateTable.png)
 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/table.png)
 
-Describe Table details
+### Describe Table details
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/facebookTable.png)
 
-Step 2: Queries  
-Query 1: PrefixFilter: This filter takes one argument as a prefix of a row key. It returns solely those key-values present in the very row that starts with the specified row prefix
+## Step 2: Queries  
+### Query 1: PrefixFilter: This filter takes one argument as a prefix of a row key. It returns solely those key-values present in the very row that starts with the specified row prefix
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/query1.png)
 
-Query 2: MultipleColumnPrefixFilter: This filter takes a listing of column prefixes. It returns key-values that are present in the very column that starts with any of the specified column prefixes. every column prefixes should be a form qualifier.
+### Query 2: MultipleColumnPrefixFilter: This filter takes a listing of column prefixes. It returns key-values that are present in the very column that starts with any of the specified column prefixes. every column prefixes should be a form qualifier.
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/query2.png)
 
 
-Query 3: ColumnCountGetFilter: This filter takes one argument a limit. It returns the primary limit number of columns within the table.
+### Query 3: ColumnCountGetFilter: This filter takes one argument a limit. It returns the primary limit number of columns within the table.
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/query3.png)
 
 
-Query 4: Filter applied column family wise
+### Query 4: Filter applied column family wise
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/getDataInCF1.png)
 
 
 1. Cassandra implementation:  
-Step 1: Create Keyspace and Table named facebook
-The table facebook is created with messages from different Users as columns (user1, user2 etc).
+## Step 1: Create Keyspace and Table named facebook
+### The table facebook is created with messages from different Users as columns (user1, user2 etc).
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/createKeySpace%26Table.png)
 
-Insert data in the created Table
+### Insert data in the created Table
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/inserDataInTable.png)
 
-Final updated Table with data
+### Final updated Table with data
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/completeTable.png)
 
-Final created Keyspace description
+### Final created Keyspace description
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/describeKeyspace.png)
 
-Step 2: Perform queries on the created facebook Table to get the desired output.  
-Query 1: Term search - performs the text search to find the particular text sent by any user
+## Step 2: Perform queries on the created facebook Table to get the desired output.  
+### Query 1: Term search - performs the text search to find the particular text sent by any user
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/query1Cass.png)
 
 
-Query 2: User search - returns all the contents from the selected User
+### Query 2: User search - returns all the contents from the selected User
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/query2Cass.png)
 
 
-Query 3: Interaction Search - returns all the conversation with all the users for a particular User ID
+### Query 3: Interaction Search - returns all the conversation with all the users for a particular User ID
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/query3Cass.png)
 
 
