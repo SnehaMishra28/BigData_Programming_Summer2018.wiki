@@ -131,6 +131,21 @@ Cassandra implementation:
 # Part 4    
 Comparison of Cassandra and HBase based on the selected use case:  
 
+### HBase:  
+1. Has a simpler consistency model than Cassandra.  
+1. Very good scalability and performance for their data patterns.  
+1. Most feature rich for their requirements: auto load balancing and failover, compression support, multiple shards per server, etc.  
+1. HDFS, the filesystem used by HBase, supports replication, end-to-end checksums, and automatic rebalancing.  
+1. Facebook's operational teams have a lot of experience using HDFS because Facebook is a big user of Hadoop and Hadoop uses HDFS as its distributed file system.   
+
+### Cassandra:  
+1. Wide-column store based on ideas of BigTable and DynamoDB.  
+1. SQL-like DML and DDL statements (CQL).  
+1. APIs and other access methods - Proprietary protocol, Thrift.  
+1. No Server-side scripts. 	 
+1. User concepts - Access rights for users can be defined per object.  
+
+
 # References  
 1. https://stackoverflow.com/questions/28130774/how-did-facebook-use-cassandra-for-inbox-search-if-caasandra-has-no-search-capa
 1. https://www.quora.com/What-is-inbox-search-on-Facebook
