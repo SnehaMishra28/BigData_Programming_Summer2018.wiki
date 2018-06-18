@@ -54,3 +54,4 @@ https://www.quora.com/What-is-inbox-search-on-Facebook
 http://highscalability.com/blog/2010/11/16/facebooks-new-real-time-messaging-system-hbase-to-store-135.html
 http://horicky.blogspot.com/2010/10/bigtable-model-with-cassandra-and-hbase.html
 https://learnhbase.wordpress.com/2013/03/02/hbase-shell-commands/
+https://drill.apache.org/docs/querying-hbase/
