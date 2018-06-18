@@ -87,3 +87,4 @@ The data by default is stored at:
 # References:
 1. http://codefoundries.com/developer/cassandra/cassandra-installation-mac.html
 1. https://gist.github.com/hkhamm/a9a2b45dd749e5d3b3ae
+1. https://www.tutorialspoint.com/cassandra/cassandra_shell_commands.htm
