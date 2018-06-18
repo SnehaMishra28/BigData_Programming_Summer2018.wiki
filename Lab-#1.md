@@ -12,6 +12,9 @@ Class ID: 19
 Email: aditya.soman@mail.umkc.edu  
 [GitHub](https://github.com/adityasomann/Big-Data-Programming/wiki/Lab-1)  
 
+YouTube Link explaining the Lab work can be found [here](https://www.youtube.com/watch?v=5ih-MBgo7SY&feature=youtu.be)  
+
+
 # Objective  
 1. Hadoop MapReduce Algorithm  
 1. Use Case Based No SQL Comparison    
