@@ -26,3 +26,4 @@ Introduction of Hive.
 
 # References:
 https://gist.github.com/giwa/ed13ac177c1e1a97fba0
+https://askubuntu.com/questions/280768/how-to-rename-a-file-in-terminal
