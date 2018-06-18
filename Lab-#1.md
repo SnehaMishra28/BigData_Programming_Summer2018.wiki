@@ -73,6 +73,28 @@ Query 4: Filter applied column family wise
 
 
 1. Cassandra implementation:  
+Step 1: Create Keyspace and Table named facebook
+The table facebook is created with messages from different Users as columns (user1, user2 etc).
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/createKeySpace%26Table.png)
+
+Insert data in the created Table
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/inserDataInTable.png)
+
+Final updated Table with data
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/completeTable.png)
+
+Final created Keyspace description
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/describeKeyspace.png)
+
+Step 2: Perform queries on the created facebook Table to get the desired output
+Query 1: 
+
+
+Query 2: 
+
+
+Query 3: 
+
 
 
 1. Comparison of Cassandra and HBase based on the selected use case:  
