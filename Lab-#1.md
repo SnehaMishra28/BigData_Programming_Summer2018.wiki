@@ -14,6 +14,8 @@ Email: aditya.soman@mail.umkc.edu
 
 YouTube Link explaining the Lab work can be found [here](https://www.youtube.com/watch?v=5ih-MBgo7SY&feature=youtu.be)  
 
+The report for the Lab work is  
+
 
 # Objective  
 1. Hadoop MapReduce Algorithm  
