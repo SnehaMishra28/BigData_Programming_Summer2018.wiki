@@ -86,15 +86,17 @@ Final updated Table with data
 Final created Keyspace description
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/describeKeyspace.png)
 
-Step 2: Perform queries on the created facebook Table to get the desired output
-Query 1: 
+Step 2: Perform queries on the created facebook Table to get the desired output.  
+Query 1: Term search - performs the text search to find the particular text sent by any user
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/query1Cass.png)
 
 
-Query 2: 
+Query 2: User search - returns all the contents from the selected User
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/query2Cass.png)
 
 
-Query 3: 
-
+Query 3: Interaction Search - returns all the conversation with all the users for a particular User ID
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/query3Cass.png)
 
 
 1. Comparison of Cassandra and HBase based on the selected use case:  
