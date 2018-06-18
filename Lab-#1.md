@@ -36,8 +36,10 @@ These use cases were discussed in Lecture 1: Cassandra.
 
 
 # Solution 2    
-## Use Case: Facebook Messaging - inbox/ term search    
+## Use Case: Facebook Messaging - Inbox/ Term Search    
+The basic idea is that you use the user id as the partition key, and then all the information you need for an inbox search will be clustered as rows in that partition. You can then set up multiple tables like this with different types of data clustered in the partition to support different types of searches. Since Cassandra can access a partition in essentially constant time even with millions of users, the system can scale and remain fast as you add nodes and users.  
 
+When you login to Facebook and click Messages => "See all messages", you will see a search box... you can search your inbox in there..  
 
 # References  
 
