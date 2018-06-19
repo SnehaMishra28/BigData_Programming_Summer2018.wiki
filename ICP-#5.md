@@ -28,3 +28,4 @@ Introduction of Hive.
 https://gist.github.com/giwa/ed13ac177c1e1a97fba0
 https://askubuntu.com/questions/280768/how-to-rename-a-file-in-terminal
 http://hadooptutorial.info/partitioning-in-hive/
+https://stackoverflow.com/questions/34678597/add-partitions-on-existing-hive-table
