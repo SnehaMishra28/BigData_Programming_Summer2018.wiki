@@ -13,14 +13,24 @@ Email: aditya.soman@mail.umkc.edu
 [GitHub](https://github.com/adityasomann/Big-Data-Programming)  
 
 # Objective  
-Introduction of Hive.  
+Introduction to Hive.    
 
 # Features  
 1. Install Hive.  
+1. Hive is a data warehousing system to store structured data on Hadoop file system and provides an easy query these data by execution Hadoop MapReduce plans. 
+1. Basics of Hive QL.  
   
+# In Class Exercise:
+## Question 1: Create Hive Tables and Perform Queries for Use Case based on Petrol Data. See the Slides for details.   
+### Step1: 
 
-# Steps  
-## Step 1: Install the Hive    
+
+
+### Step 2: 
+
+
+
+## Question 2: Create Hive Tables and Perform Queries for Use Case based on OlympicsData. See the Slides for details.      
 
 
 
