@@ -23,11 +23,39 @@ Introduction to Hive.
 
 # Steps:
 ## Step 1: Configure mysql (first time user only)  
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%235/Documents/mysql1.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%235/Documents/mysql2.png)
 
 
 ## Step 2: Download and install Hive  
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%235/Documents/installHive.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%235/Documents/updateConf.png)
+
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%235/Documents/updateConf1.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%235/Documents/updateConf2.png)
+
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%235/Documents/updateConf3.png)
+
 
 ## Step 3: Run Hive  
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%235/Documents/startHive.png)
+
+## Step 3: Create Tables
+### Petrol Table
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%235/Documents/createPetrol.png)
+
+### Load Data in Petrol Table
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%235/Documents/loadPetrol.png)
+
+
+### Olympic Table  
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%235/Documents/createLoadOlympic.png)
+
 
 
 # In Class Exercise:
@@ -47,21 +75,21 @@ Introduction to Hive.
 
 
 ## Question 2: Create Hive Tables and Perform Queries for Use Case based on OlympicsData. See the Slides for details.      
-### Query 1: 
+### Query 1: select country,SUM(total) from olympic where sport = “Swimming” GROUP BY country;
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%235/Documents/olympic1.png)
 
 
+### Query 2: select year,SUM(total) from olympic where country = “India” GROUP BY year
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%235/Documents/olympic2.png)
 
-### Query 2: 
+### Query 3: select country,SUM(total) from olympic GROUP BY country;
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%235/Documents/olympic3.png)
 
+### Query 4: select country,SUM(gold) from olympic GROUP BY country;
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%235/Documents/olympic4.png)
 
-### Query 3: 
-
-
-### Query 4: 
-
-
-### Query 5: 
-
+### Query 5: Which country got medals for Shooting, year wise classification
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%235/Documents/olympic5.png)
 
 
 # References:
