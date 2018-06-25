@@ -23,7 +23,7 @@ Introduction to Sqoop.
   
 
 # Steps:  
-## Step 1: Install Sqoop (Cloudera)   
+## Step 1: Install Sqoop (or Cloudera)   
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/conf1.png)
 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/conf2.png)
