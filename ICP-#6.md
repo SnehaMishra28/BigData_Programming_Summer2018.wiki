@@ -24,12 +24,35 @@ Introduction to Sqoop.
 
 # Steps:  
 ## Step 1: Install Sqoop (Cloudera)   
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/conf1.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/conf2.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/conf3.png)
+
 
 ## Step 2: Import and export mySQL Tables to HDFS   
 
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/1_1.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/1_2.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/1_3.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/1_4.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/1_5.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/1_6.png)
+
+
 ## Step 3: Import and export tables to Relational Databases   
 
+
+
+
 ## Step 4: Perform three queries from databases    
+
 
 
 
