@@ -13,7 +13,11 @@ Email: aditya.soman@mail.umkc.edu
 [GitHub](https://github.com/adityasomann/Big-Data-Programming)  
 
 # Objective  
-Introduction to Lucene.    
+Introduction to Lucene. Its properties include:  
+1. Fast, high performance,  scalable  search/IR  library
+1. Open source
+1. Provides advanced search options like synonyms, stopwords, based on similarity, proximity.  
+
 
 # Features  
  
