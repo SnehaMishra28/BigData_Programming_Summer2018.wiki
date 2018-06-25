@@ -23,7 +23,14 @@ Introduction to Sqoop.
   
 
 # Steps:  
-## Step 1: Configure mysql (first time user only)  
+## Step 1: Install Sqoop (Cloudera)   
+
+## Step 2: Import and export mySQL Tables to HDFS   
+
+## Step 3: Import and export tables to Relational Databases   
+
+## Step 4: Perform three queries from databases    
+
 
 
 # References:  
