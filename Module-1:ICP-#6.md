@@ -34,6 +34,7 @@ Introduction to Sqoop.
 ## Step 2: Part 1  
 ### Import and export mySQL Tables to HDFS   
 
+
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/1_1.png)
 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/1_2.png)
@@ -45,6 +46,10 @@ Introduction to Sqoop.
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/1_5.png)
 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/1_6.png)
+
+
+
+
 
 
 ## Step 2: Part 2     
