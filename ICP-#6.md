@@ -1,4 +1,29 @@
+Team: 12  
+Professor: Yugyung Lee  
 
+Name: Sneha Mishra  
+Class ID: 11  
+Email: smccr@mail.umkc.edu   
+[MyGitHub](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/tree/master/ICP/ICP%236) 
+
+Technical Partner:  
+Name: Aditya Soman  
+Class ID: 19  
+Email: aditya.soman@mail.umkc.edu  
+[GitHub](https://github.com/adityasomann/Big-Data-Programming)  
+
+# Objective  
+Introduction to Sqoop.    
+
+# Features  
+1. Install Sqoop.   
+1. Use Sqoop to import and export mySQL Tables to HDFS.  
+1. Create Hive Tables through HQL script, use Sqoop to import and export tables to Relational Databases.  
+1. Perform three queries from databases.  
+  
+
+# Steps:
+## Step 1: Configure mysql (first time user only)  
 
 
 References:  
