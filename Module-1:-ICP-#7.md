@@ -13,7 +13,8 @@ Email: aditya.soman@mail.umkc.edu
 [GitHub](https://github.com/adityasomann/Big-Data-Programming)  
 
 # Objective  
-Introduction to Lucene. Its properties include:  
+Introduction to Lucene and Solr. Solr is highly reliable, scalable and fault tolerant, providing distributed indexing, replication and load-balanced querying, automated failover and recovery, centralized configuration and more. Solr powers the search and navigation features of many of the world's largest internet sites.   
+Properties of Lucene include:  
 1. Fast, high performance,  scalable  search/IR  library
 1. Open source
 1. Provides advanced search options like synonyms, stopwords, based on similarity, proximity.  
