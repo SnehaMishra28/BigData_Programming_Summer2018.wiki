@@ -59,12 +59,35 @@ Introduction to Sqoop.
 
 ## Step 2: Part 2     
 ### Import and export tables to Relational Databases
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/2_1.png)
 
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/2_2.png)
 
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/2_3.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/2_4.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/2_5.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/2_6.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/2_7.png)
 
 ## Step 2: Part 3      
 ### Perform three queries from databases  
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/3_1.png)
 
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/3_2.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/3_3.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/3_4.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/3_5.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/3_6.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%236/Documents/3_7.png)
 
 
 # References:  
