@@ -4,7 +4,7 @@ Professor: Yugyung Lee
 Name: Sneha Mishra  
 Class ID: 11  
 Email: smccr@mail.umkc.edu   
-[MyGitHub](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/tree/master/ICP/ICP%237) 
+[MyGitHub](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/wiki/Module-1:-ICP-%237) 
 
 Technical Partner:  
 Name: Aditya Soman  
