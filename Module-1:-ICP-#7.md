@@ -35,6 +35,16 @@ Properties of Lucene include:
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%237/Documents/solr3.png)
 
 
+## Step 2: Create config files  
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%237/Documents/createConfig0.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%237/Documents/createConfig.png)
+
+
+## Create Instance Dir  
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%237/Documents/generateInstanceDir.png)
+
+
 ## Part 1: Book Dataset    
 ### Document Created:  
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%237/Documents/bookCollection.png)
