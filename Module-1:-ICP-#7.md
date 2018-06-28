@@ -83,7 +83,7 @@ Properties of Lucene include:
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%237/Documents/proximitySearch.png)
 
 
-## Bonus Query:  
+## Bonus Query: Proximity search on Film dataset 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%237/Documents/proximitySearch.png)
 
 
