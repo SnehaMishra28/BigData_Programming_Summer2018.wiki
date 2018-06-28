@@ -20,12 +20,26 @@ Properties of Lucene include:
 1. Provides advanced search options like synonyms, stopwords, based on similarity, proximity.  
 
 
-# Features  
- 
+# Features   
+1. Create database using the datasets  
+1. Execute queries on the given dataset  
+1. Perform partial match, fuzzy search and proximity search  
   
 
 # Steps:  
 ## Step 1: Install Sqoop (or Cloudera)  
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%237/Documents/solr1.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%237/Documents/solr2.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/ICP%237/Documents/solr3.png)
+
+## Part 1: Book Dataset  
+
+
+
+## Part 2: Film Dataset  
+
 
 
 
