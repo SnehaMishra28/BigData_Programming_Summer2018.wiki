@@ -18,15 +18,19 @@ The report for the Lab work is  [here](https://github.com/SnehaMishra28/BigData_
 
 
 # Objective  
-  
+Understanding Hive and solr better and perform complex intuitive queries on the created database as well as collection    
 
 
 # Features   
-  
+1. Create a Hive Table including Complex Data Types
+1. Create a Solr Collection including our own Field Types  
+1. Use built-in functions in the queries  
+1. Perform 10 intuitive queries in Database
+1. Record the time execution for the queries    
   
 
 # Steps:  
-## Part 2:   
+## Part 1: HIVE USECASE   
 ### Query 1: 
 
 
@@ -45,7 +49,7 @@ The report for the Lab work is  [here](https://github.com/SnehaMishra28/BigData_
 ### Query 6: 
 
 
-## Part 2: Film Dataset  
+## Part 2: SOLR USECASE  
 ### Update the Schema.xml file:  
 
 
