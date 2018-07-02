@@ -31,22 +31,34 @@ Understanding Hive and solr better and perform complex intuitive queries on the 
 
 # Steps:  
 ## Part 1: HIVE USECASE   
-### Query 1: 
+### Query 1: Get City with max "Excellent" Rating 
 
 
-### Query 2: 
+### Query 2: Get count of cities that use Indian Rupees
 
 
-### Query 3: 
+### Query 3: Get the Costliest Restaurant Details
 
 
-### Query 4: 
+### Query 4: Get the restaurant with the most number of votes
 
 
-### Query 5: 
+### Query 5: Get the restaurant with the best customer satisfaction
 
 
-### Query 6: 
+### Query 6: Get the Top 10 most recurring restaurants
+
+
+### Query 7: Get all restaurants that offer French Cuisine
+
+
+### Query 8: Get Top 10 restaurants with "Excellent" rating and sort them by descending order of votes
+
+
+### Query 9: Get Top 10 restaurants with high price range and "Excellent" rating and sort them by descending order of average cost
+
+
+### Query 10: Get Top 10 restaurants with high price range and "Poor" rating and sort them by descending order of average cost
 
 
 ## Part 2: SOLR USECASE  
