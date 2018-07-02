@@ -22,16 +22,20 @@ Introduction to Apache Spark, it is a unified analytics engine for big data proc
 1. Breadth First Search in Graph using Map-Reduce in Apache Spark   
   
 
-# Steps:  
-## Part 1: Implement Spark Transformations and Spark Actions  
+# Steps:
+## Step 1: Spark Installation  
+
+
+## Step 2: Implement the given Use Cases    
+### UseCase 1: Implement Spark Transformations and Spark Actions  
 
 
 
-## Part 2: Matrix Multiplication   
+### UseCase 2: Matrix Multiplication   
 
 
 
-## Bonus: Breadth First Search    
+### UseCase Bonus: Breadth First Search    
 
 
 
