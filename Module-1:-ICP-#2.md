@@ -1,4 +1,4 @@
-This is the landing page for my ICP#1.  
+This is the landing page for my ICP#2.  
 
 Name: Sneha Mishra  
 Class ID: 11  
