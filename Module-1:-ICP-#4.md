@@ -1,11 +1,11 @@
 This is the landing page for my ICP #4.  
 
 Team: 12  
+Professor: Yugyung Lee 
 
 Name: Sneha Mishra  
 Class ID: 11  
-Email: smccr@mail.umkc.edu  
-Professor: Yugyung Lee  
+Email: smccr@mail.umkc.edu   
 [MyGitHub](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/tree/master/ICP/ICP%234) 
 
 Technical Partner:  
