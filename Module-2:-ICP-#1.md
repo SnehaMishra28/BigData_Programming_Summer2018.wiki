@@ -24,9 +24,29 @@ Introduction to Apache Spark, it is a unified analytics engine for big data proc
 
 # Steps:
 ## Step 1: Spark Installation  
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/Module2_ICP%231/Documents/sparkInstallations.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/Module2_ICP%231/Documents/sparkInstallations0.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/Module2_ICP%231/Documents/sparkInstallations2.png)
 
 
-## Step 2: Implement the given Use Cases    
+## Step 2: Testing the Application after installation  
+### Testing Code:  
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/Module2_ICP%231/Documents/testCode.png)
+
+
+### Input given:  
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/Module2_ICP%231/Documents/testInput.png)
+
+### Output:  
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/Module2_ICP%231/Documents/testOutput.png)
+
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/Module2_ICP%231/Documents/testOutput1.png)
+
+
+## Step 3: Implement the given Use Cases    
 ### UseCase 1: Implement Spark Transformations and Spark Actions  
 
 
