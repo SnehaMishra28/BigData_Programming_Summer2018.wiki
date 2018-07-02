@@ -6,11 +6,17 @@ Class ID: 11
 Email: smccr@mail.umkc.edu   
 [MyGitHub](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/wiki/Module-1:-ICP-%237) 
 
-Technical Partner:  
+Technical Partner 1:  
 Name: Aditya Soman  
 Class ID: 19  
 Email: aditya.soman@mail.umkc.edu  
 [GitHub](https://github.com/adityasomann/Big-Data-Programming)  
+
+Technical Partner 2:  
+Name: Bilal Mustafa  
+Class ID: 13  
+Email: bmf4f@mail.umkc.edu  
+[GitHub]
 
 
 YouTube Link explaining the Lab work can be found [here](https://youtu.be/PfjgaH2Hm_o)  
