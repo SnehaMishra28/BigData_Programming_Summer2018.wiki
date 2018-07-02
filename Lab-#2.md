@@ -39,14 +39,16 @@ Understanding Hive and solr better and perform complex intuitive queries on the 
 
 
 ### Query 1: Get City with max "Excellent" Rating 
-#### Query: Select max(address.city) from tomato where rating.text = "Excellent";
+#### Query:   
+Select max(address.city) from tomato where rating.text = "Excellent";
 
 
 #### Output: 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/1_1.png)
 
 ### Query 2: Get count of cities that use Indian Rupees 
-#### Query: Select count(address.city) from tomato where cost.currency = "Indian Rupees(Rs.)";
+#### Query:   
+Select count(address.city) from tomato where cost.currency = "Indian Rupees(Rs.)";
 
 
 #### Output: 
@@ -60,49 +62,56 @@ Understanding Hive and solr better and perform complex intuitive queries on the 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/1_3.png)
 
 ### Query 4: Get the restaurant with the most number of votes 
-#### Query: Select name, address.address, address.city, rating.votes, cost.avg_cost from zomato sort by votes desc limit 1;
+#### Query:   
+Select name, address.address, address.city, rating.votes, cost.avg_cost from zomato sort by votes desc limit 1;
 
 
 #### Output: 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/1_4.png)
 
 ### Query 5: Get the restaurant with the best customer satisfaction 
-#### Query: Select name, addresss.address, address.city, cost.avg_cost, rating.text, cuisines from zomato where policy.table_booking = "Yes" and policy.online_delivery="Yes" and policy.delv_now="Yes";
+#### Query:   
+Select name, addresss.address, address.city, cost.avg_cost, rating.text, cuisines from zomato where policy.table_booking = "Yes" and policy.online_delivery="Yes" and policy.delv_now="Yes";
 
 
 #### Output: 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/1_5.png)
 
 ### Query 6: Get the Top 10 most recurring restaurants 
-#### Query: Select name, count(*) as count from zomato group by name order by count desc limit 10;
+#### Query:   
+Select name, count(*) as count from zomato group by name order by count desc limit 10;
 
 
 #### Output: 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/1_6.png)
 
 ### Query 7: Get all restaurants that offer French Cuisine
-#### Query: Select name, address.address, address.city, cost.avg_cost, rating.text from zomato where locate("French", cuisines)>0;
+#### Query:   
+Select name, address.address, address.city, cost.avg_cost, rating.text from zomato where locate("French", cuisines)>0;
 
 
 #### Output: 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/1_7.png)
 
 ### Query 8: Get Top 10 restaurants with "Excellent" rating and sort them by descending order of votes 
-#### Query: Select name, address.address, address.city, cuisines, rating.votes from zomato where rating.text = "Excellent" sort by votes desc limit 10;
+#### Query:   
+Select name, address.address, address.city, cuisines, rating.votes from zomato where rating.text = "Excellent" sort by votes desc limit 10;
 
 
 #### Output: 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/1_8.png)
 
 ### Query 9: Get Top 10 restaurants with high price range and "Excellent" rating and sort them by descending order of average cost 
-#### Query: Select name, address.address, address.city, cuisines, cost.avg_cost from zomato where cost.price_range > 3 and rating.text = "Excellent" order by avg_cost desc limit 10;
+#### Query:   
+Select name, address.address, address.city, cuisines, cost.avg_cost from zomato where cost.price_range > 3 and rating.text = "Excellent" order by avg_cost desc limit 10;
 
 
 #### Output: 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/1_9.png)
 
 ### Query 10: Get Top 10 restaurants with high price range and "Poor" rating and sort them by descending order of average cost 
-#### Query: Select name, address.address, address.city, cuisines, cost.avg_cost from zomato where cost.price_range > 3 and rating.text = "Poor" order by avg_cost desc limit 10;
+#### Query:   
+Select name, address.address, address.city, cuisines, cost.avg_cost from zomato where cost.price_range > 3 and rating.text = "Poor" order by avg_cost desc limit 10;
 
 #### Output: 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/1_10.png)
