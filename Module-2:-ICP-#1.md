@@ -23,11 +23,11 @@ Introduction to Apache Spark, it is a unified analytics engine for big data proc
   
 
 # Steps:  
-## Part 1: Matrix Multiplication  
+## Part 1: Implement Spark Transformations and Spark Actions  
 
 
 
-## Part 2: Merge-Sort Algorithm   
+## Part 2: Matrix Multiplication   
 
 
 
