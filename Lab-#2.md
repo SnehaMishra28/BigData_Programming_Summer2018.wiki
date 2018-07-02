@@ -129,7 +129,8 @@ Select name, address.address, address.city, cuisines, cost.avg_cost from zomato 
 The schema needed to be updated to be used in Solr. The updated schema can be found [here](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Source/schema.xml)
 
 ### Document Created:  
-
+The document created after importing the dataset is 
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/solr_Document.png)
 
 
 ### Query 1: Get all restaurants with Indian Cuisine
