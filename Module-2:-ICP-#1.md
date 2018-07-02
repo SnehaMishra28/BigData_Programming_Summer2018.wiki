@@ -48,7 +48,29 @@ Introduction to Apache Spark, it is a unified analytics engine for big data proc
 
 ## Step 3: Implement the given Use Cases    
 ### UseCase 1: Implement Spark Transformations and Spark Actions  
+#### Transformation Code:  
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/Module2_ICP%231/Documents/1_Code1.png)
 
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/Module2_ICP%231/Documents/1_Code2.png)
+
+#### WordCount Code:  
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/Module2_ICP%231/Documents/1_wordCount1.png)
+
+#### Transformation Output:  
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/Module2_ICP%231/Documents/1_TransformationOutput.png)
+
+#### WordCount Output:  
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/Module2_ICP%231/Documents/1_WordCountOutput.png)
+
+
+#### Split Folder Structure:  
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/Module2_ICP%231/Documents/1_SplitOutputFolder1.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/Module2_ICP%231/Documents/1_SplitOutputFolder2.png)
+
+
+#### Output:
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/ICP/Module2_ICP%231/Documents/1_Output1.png)
 
 
 ### UseCase 2: Matrix Multiplication   
