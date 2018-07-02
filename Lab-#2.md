@@ -12,9 +12,9 @@ Class ID: 19
 Email: aditya.soman@mail.umkc.edu  
 [GitHub](https://github.com/adityasomann/Big-Data-Programming)  
 
-YouTube Link explaining the Lab work can be found [here](https://youtu.be/GtXAtZerQuQ)  
 
-The report for the Lab work is  [here](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%231/Documents/Lab%201.docx)
+YouTube Link explaining the Lab work can be found [here](https://youtu.be/PfjgaH2Hm_o)  
+The report for the Lab work is  [here](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Source/report.docx)
 
 
 # Objective  
@@ -117,8 +117,10 @@ Select name, address.address, address.city, cuisines, cost.avg_cost from zomato 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/1_10.png)
 
 ## Part 2: SOLR USECASE  
-### Update the Schema.xml file:  
+### The dataset needs to be updated. Updated dataset can be found [here](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Source/lab2%20sol.txt)
 
+### Update the Schema.xml file:   
+The schema needed to be updated to be used in Solr. The updated schema can be found [here](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Source/schema.xml)
 
 ### Document Created:  
 
