@@ -31,6 +31,9 @@ Understanding Hive and solr better and perform complex intuitive queries on the 
 
 # Steps:  
 ## Part 1: HIVE USECASE   
+### Table created:  
+
+
 ### Query 1: Get City with max "Excellent" Rating 
 
 
@@ -83,6 +86,20 @@ Understanding Hive and solr better and perform complex intuitive queries on the 
 
 ### Query 5: 
 
+
+### Query 6: 
+
+
+### Query 7: 
+
+
+### Query 8: 
+
+
+### Query 9: 
+
+
+### Query 10: 
 
 
 
