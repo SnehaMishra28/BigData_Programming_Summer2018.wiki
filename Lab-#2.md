@@ -32,11 +32,11 @@ Understanding Hive and solr better and perform complex intuitive queries on the 
 # Steps:  
 ## Part 1: HIVE USECASE   
 ### Hive Dataset: 
-#### The given Dataset needs to be modified and divided into appropriate columns. The updated dataset can be found here  
+#### The given Dataset needs to be modified and divided into appropriate columns. The updated dataset can be found [here](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/tree/master/Lab/Lab%232/Source)  
 
 
 ### Table created:  
-
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/HiveTable.png)
 
 ### Query 1: Get City with max "Excellent" Rating 
 #### Query:   
@@ -125,33 +125,57 @@ Select name, address.address, address.city, cuisines, cost.avg_cost from zomato 
 
 
 ### Query 1: Get all restaurants with Indian Cuisine
-
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/2_1.png)
 
 ### Query 2: Get the restaurant with the best customer satisfaction
-
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/2_2.png)
 
 ### Query 3: Get the restaurants with "Poor" ratings but are expensive
-
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/2_3.png)
 
 ### Query 4: Get the restaurant with "Excellent" ratings sorted in descending order of Votes
-
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/2_4.png)
 
 ### Query 5: Get the Top 10 restaurants which don'92t have "Excellent" rating but are expensive
-
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/2_5.png)
 
 ### Query 6: Get the Top 10 costliest restaurants in the Northern Hemisphere
-
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/2_6.png)
 
 ### Query 7: Get the Top 10 most popular restaurants
+#### Query:  
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/2_7_Query.png)
+
+
+#### Output: 
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/2_7.png)
 
 
 ### Query 8: Get Top 10 most commonly used currencies
+#### Query:  
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/2_8_Query.png)
+
+
+#### Output: 
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/2_8.png)
 
 
 ### Query 9: Get the cities with the most number of restaurants
+#### Query:  
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/2_9_Query.png)
+
+
+#### Output: 
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/2_9.png)
 
 
 ### Query 10: Restaurants with the same locality
+#### Query:  
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/2_10_Query.png)
+
+
+#### Output: 
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/2_10.png)
 
 
 
