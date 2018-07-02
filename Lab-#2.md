@@ -31,6 +31,10 @@ Understanding Hive and solr better and perform complex intuitive queries on the 
 
 # Steps:  
 ## Part 1: HIVE USECASE   
+### Hive Dataset: 
+#### The given Dataset needs to be modified and divided into appropriate columns. The updated dataset can be found here  
+
+
 ### Table created:  
 
 
