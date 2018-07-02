@@ -72,34 +72,34 @@ Understanding Hive and solr better and perform complex intuitive queries on the 
 
 
 
-### Query 1: 
+### Query 1: Get all restaurants with Indian Cuisine
 
 
-### Query 2: 
+### Query 2: Get the restaurant with the best customer satisfaction
 
 
-### Query 3: 
+### Query 3: Get the restaurants with "Poor" ratings but are expensive
 
 
-### Query 4: 
+### Query 4: Get the restaurant with "Excellent" ratings sorted in descending order of Votes
 
 
-### Query 5: 
+### Query 5: Get the Top 10 restaurants which don'92t have "Excellent" rating but are expensive
 
 
-### Query 6: 
+### Query 6: Get the Top 10 costliest restaurants in the Northern Hemisphere
 
 
-### Query 7: 
+### Query 7: Get the Top 10 most popular restaurants
 
 
-### Query 8: 
+### Query 8: Get Top 10 most commonly used currencies
 
 
-### Query 9: 
+### Query 9: Get the cities with the most number of restaurants
 
 
-### Query 10: 
+### Query 10: Restaurants with the same locality
 
 
 
