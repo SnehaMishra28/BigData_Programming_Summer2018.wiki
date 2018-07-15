@@ -76,15 +76,25 @@ Understanding Hadoop MapReduce Algorithm and Spark Data Frames better and perfor
 
 
 ## Part 2.c) Perform any 5 queries in Spark RDD’s and Spark Data Frames:   
-### Query 1: 
+### Query 1: Join  
+#### Query - footballrdd.join(cricketrdd, "Countries").rdd.saveAsTextFile("joinop")
+#### Output - 
 
-### Query 2: 
+### Query 2: Union  
+#### Query - footballrdd.unionAll(cricketrdd).rdd.saveAsTextFile("unionop")
+#### Output - 
 
-### Query 3: 
+### Query 3: distinct  
+#### Query - footballrdd.unionAll(cricketrdd).rdd.saveAsTextFile("unionop")
+#### Output - 
 
-### Query 4: 
+### Query 4: Count  
+#### Query - print(footballrdd.count())
+#### Output - 
 
-### Query 5: 
+### Query 5: Distinct Count  
+#### Query - print(footballrdd.select('Football Winner').distinct().count())
+#### Output - 
 
 
 
