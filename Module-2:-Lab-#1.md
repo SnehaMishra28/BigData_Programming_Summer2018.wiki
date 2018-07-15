@@ -30,7 +30,7 @@ Understanding Hive and solr better and perform complex intuitive queries on the 
   
 
 # Steps:  
-## Part 1: HIVE USECASE   
+## Part 1: Hadoop MapReduce Algorithm Use Case   
 ### Hive Dataset: 
 #### The given Dataset needs to be modified and divided into appropriate columns. The updated dataset can be found [here](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/tree/master/Lab/Lab%232/Source)  
 
@@ -116,34 +116,26 @@ Select name, address.address, address.city, cuisines, cost.avg_cost from zomato 
 #### Output: 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/1_10.png)
 
-## Part 2: SOLR USECASE  
-### The dataset needs to be updated. Updated dataset can be found [here](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Source/lab2%20sol.txt)
-
-### Update the Schema.xml file:   
-The schema needed to be updated to be used in Solr. The updated schema can be found [here](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Source/schema.xml)
-
-### Document Created:  
-The document created after importing the dataset is 
-![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/solr_Document.png)
-
+## Part 2: Spark Data Frames Use Case  
+### Another dataset needs to be created to perform some operations such as Join, Union etc on the given Dataset. Created dataset can be found [here]()
 
 ### Query 1: Get all restaurants with Indian Cuisine
-![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/2_1.png)
+
 
 ### Query 2: Get the restaurant with the best customer satisfaction
-![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/2_2.png)
+
 
 ### Query 3: Get the restaurants with "Poor" ratings but are expensive
-![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/2_3.png)
+
 
 ### Query 4: Get the restaurant with "Excellent" ratings sorted in descending order of Votes
-![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/2_4.png)
+
 
 ### Query 5: Get the Top 10 restaurants which don'92t have "Excellent" rating but are expensive
-![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/2_5.png)
+
 
 ### Query 6: Get the Top 10 costliest restaurants in the Northern Hemisphere
-![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/2_6.png)
+
 
 ### Query 7: Get the Top 10 most popular restaurants
 #### Query:  
