@@ -39,6 +39,12 @@ Understanding Hadoop MapReduce Algorithm and Spark Data Frames better and perfor
 ## Part 2: Spark Data Frames Use Case  
 ### Another dataset needs to be created to perform some operations such as Join, Union etc on the given Dataset. Created dataset can be found [here]()
 
+### Part 2.a) Create  a Spark  DataFrame:    
+
+### Part 2.b) Perform  10  intuitive:    
+
+### Part 2.c) Perform any 5 queries in Spark RDD’s and Spark Data Frames:   
+
 ### Query 1: Get all restaurants with Indian Cuisine
 
 
@@ -55,42 +61,6 @@ Understanding Hadoop MapReduce Algorithm and Spark Data Frames better and perfor
 
 
 ### Query 6: Get the Top 10 costliest restaurants in the Northern Hemisphere
-
-
-### Query 7: Get the Top 10 most popular restaurants
-#### Query:  
-![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/2_7_Query.png)
-
-
-#### Output: 
-![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/2_7.png)
-
-
-### Query 8: Get Top 10 most commonly used currencies
-#### Query:  
-![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/2_8_Query.png)
-
-
-#### Output: 
-![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/2_8.png)
-
-
-### Query 9: Get the cities with the most number of restaurants
-#### Query:  
-![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/2_9_Query.png)
-
-
-#### Output: 
-![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/2_9.png)
-
-
-### Query 10: Restaurants with the same locality
-#### Query:  
-![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/2_10_Query.png)
-
-
-#### Output: 
-![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Lab%232/Documents/2_10.png)
 
 
 
