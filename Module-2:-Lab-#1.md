@@ -36,45 +36,69 @@ Understanding Hadoop MapReduce Algorithm and Spark Data Frames better and perfor
 
 
 
+
 ## Part 2: Spark Data Frames Use Case  
 ### Another dataset needs to be created to perform some operations such as Join, Union etc on the given Dataset. Created dataset can be found [here]()
 
-### Part 2.a) Create  a Spark  DataFrame:    
+## Part 2.a) Create  a Spark  DataFrame:    
+### The DataFrame can be found ---------
 
-### Part 2.b) Perform  10  intuitive:    
-
-### Part 2.c) Perform any 5 queries in Spark RDD’s and Spark Data Frames:   
-
-### Query 1: Get all restaurants with Indian Cuisine
+## Part 2.b) Perform  10  intuitive:    
+### Query 1: 
 
 
-### Query 2: Get the restaurant with the best customer satisfaction
+### Query 2: 
 
 
-### Query 3: Get the restaurants with "Poor" ratings but are expensive
+### Query 3: 
 
 
-### Query 4: Get the restaurant with "Excellent" ratings sorted in descending order of Votes
+### Query 4: 
 
 
-### Query 5: Get the Top 10 restaurants which don'92t have "Excellent" rating but are expensive
+### Query 5: 
 
 
-### Query 6: Get the Top 10 costliest restaurants in the Northern Hemisphere
+### Query 6: 
+
+
+### Query 7: 
+
+
+### Query 8: 
+
+
+### Query 9: 
+
+
+### Query 10: 
+
+
+
+## Part 2.c) Perform any 5 queries in Spark RDD’s and Spark Data Frames:   
+### Query 1: 
+
+### Query 2: 
+
+### Query 3: 
+
+### Query 4: 
+
+### Query 5: 
 
 
 
 # References:
 
-https://snap.stanford.edu/data/egonets-Facebook.html
+1. https://snap.stanford.edu/data/egonets-Facebook.html
 
-https://umkc.app.box.com/s/y6juor0fwe96f6louboy3mvbfpli6pgt
+1. https://umkc.app.box.com/s/y6juor0fwe96f6louboy3mvbfpli6pgt
 
 ### FIFA World Cup Dataset:   
-https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv
+1. https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv
 
 ### Kickstarter Projects Dataset:    
-https://www.kaggle.com/kemical/kickstarter-projects
+1. https://www.kaggle.com/kemical/kickstarter-projects
 
 ### Google-Landmarks Dataset:   
-https://www.kaggle.com/google/google-landmarks-dataset
+1. https://www.kaggle.com/google/google-landmarks-dataset
