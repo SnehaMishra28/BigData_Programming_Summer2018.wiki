@@ -41,7 +41,7 @@ Understanding Hadoop MapReduce Algorithm and Spark Data Frames better and perfor
 ### Another dataset needs to be created to perform some operations such as Join, Union etc on the given Dataset. Created dataset can be found [here]()
 
 ## Part 2.a) Create  a Spark  DataFrame:    
-#### Query: 
+#### Query:
 cricket_df = spark.read.option("header", "true").csv("/Users/snehamishra/Downloads/cric.csv")
 #### The DataFrame can be found ---------
 
