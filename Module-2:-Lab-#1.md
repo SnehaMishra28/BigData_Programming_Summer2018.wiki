@@ -38,7 +38,7 @@ Understanding Hadoop MapReduce Algorithm and Spark Data Frames better and perfor
 
 
 ## Part 2: Spark Data Frames Use Case  
-### Another dataset needs to be created to perform some operations such as Join, Union etc on the given Dataset. Created dataset can be found [here](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%231/Source/cric.csv)
+#### Another dataset needs to be created to perform some operations such as Join, Union etc on the given Dataset.      Created dataset can be found [here](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%231/Source/cric.csv)
 
 ## Part 2.a) Create  a Spark  DataFrame:    
 #### Query:
