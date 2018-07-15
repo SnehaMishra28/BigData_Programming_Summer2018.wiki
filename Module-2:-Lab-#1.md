@@ -41,38 +41,49 @@ Understanding Hadoop MapReduce Algorithm and Spark Data Frames better and perfor
 ### Another dataset needs to be created to perform some operations such as Join, Union etc on the given Dataset. Created dataset can be found [here]()
 
 ## Part 2.a) Create  a Spark  DataFrame:    
-### The DataFrame can be found ---------
+#### Query: cricket_df = spark.read.option("header", "true").csv("/Users/snehamishra/Downloads/cric.csv")
+#### The DataFrame can be found ---------
 
 ## Part 2.b) Perform  10  intuitive:    
-### Query 1: 
+### Query 1: Number of World Cups  
+#### Query - count = football_df.count()
+#### Output - 
 
+### Query 2: Maximum number of world cup wins  
+#### Query - football_df.groupBy(['Winner']).count().orderBy("count", ascending=False).show(1)
+#### Output - 
 
-### Query 2: 
+### Query 3: Most un-lucky team(country) in the history of World Cups  
+#### Query - football_df.groupBy(['Football Runners-Up']).count().orderBy("count", ascending=False).show()
+#### Output - 
 
+### Query 4: Most number of times a country has hosted  
+#### Query - football_df.groupBy(['Countries']).count().orderBy("count", ascending=False).show(1)
+#### Output - 
 
-### Query 3: 
+### Query 5: Percentage Increase in the countries playing the sport
+#### Query - ------ image link
+#### Output - 
 
+### Query 6: Union  
+#### Query - 
+#### Output - 
 
-### Query 4: 
+### Query 7: Joining on Host Countries  
+#### Query - 
+#### Output - 
 
+### Query 8: When the football winner and the cricket winner matched   
+#### Query - football_df.join(cricket_df, football_df['Football Winner'] == cricket_df['Cricket Runner-Up']).show(1)
+#### Output - 
 
-### Query 5: 
+### Query 9: Difference in years between the 1st football world cup and the first Cricket World Cup  
+#### Query - 
+#### Output - 
 
-
-### Query 6: 
-
-
-### Query 7: 
-
-
-### Query 8: 
-
-
-### Query 9: 
-
-
-### Query 10: 
-
+### Query 10: Number of distinct countries who have won the world cup  
+#### Query - 
+#### Output - 
 
 
 ## Part 2.c) Perform any 5 queries in Spark RDD’s and Spark Data Frames:   
