@@ -22,11 +22,12 @@ Understanding Hadoop MapReduce Algorithm and Spark Data Frames better and perfor
 
 
 # Features   
-1. Run the MapReduce job on Apache Spark.
-1. Create a report including your algorithm and result screenshots to find Facebook common friends  
-1. Use built-in functions in the queries  
-1. Perform 10 intuitive queries in Database
-1. Record the time execution for the queries    
+1. Run the MapReduce job on Apache Spark. 
+1. Create a report including your algorithm and result screenshots to find Facebook common friends.  
+1. Create  a Spark  DataFrame  using  one  of  datasets.  
+1. Perform 10 intuitive queries in Database.
+1. Perform any 5 queries in Spark RDD’s and Spark Data Frames.    
+1. Compare the results.  
   
 
 # Steps:  
