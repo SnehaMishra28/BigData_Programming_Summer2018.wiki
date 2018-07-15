@@ -105,10 +105,10 @@ Understanding Hadoop MapReduce Algorithm and Spark Data Frames better and perfor
 1. https://umkc.app.box.com/s/y6juor0fwe96f6louboy3mvbfpli6pgt
 
 ### FIFA World Cup Dataset:   
-1. https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv
+https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv
 
 ### Kickstarter Projects Dataset:    
-1. https://www.kaggle.com/kemical/kickstarter-projects
+https://www.kaggle.com/kemical/kickstarter-projects
 
 ### Google-Landmarks Dataset:   
-1. https://www.kaggle.com/google/google-landmarks-dataset
+https://www.kaggle.com/google/google-landmarks-dataset
