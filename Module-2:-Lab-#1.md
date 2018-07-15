@@ -4,7 +4,7 @@ Professor: Yugyung Lee
 Name: Sneha Mishra  
 Class ID: 11  
 Email: smccr@mail.umkc.edu   
-[MyGitHub]() 
+[MyGitHub](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/wiki/Module-2:-Lab-%231) 
 
 Technical Partner:  
 Name: Aditya Soman  
@@ -183,14 +183,14 @@ The document created after importing the dataset is
 
 
 # References:
-### Zomato Restaurants Data   
-https://www.kaggle.com/shrutimehta/zomato-restaurants-data
 
-### Super Heros Dataset    
-https://www.kaggle.com/claudiodavi/superhero-set/data
+https://snap.stanford.edu/data/egonets-Facebook.html
 
-### Google Job Skills Dataset   
-https://www.kaggle.com/niyamatalmass/google-job-skills/data
+### FIFA World Cup Dataset:   
+https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv
 
-### Seinfeld Chronicles Dataset  
-https://www.kaggle.com/thec03u5/seinfeld-chronicles/data
+### Kickstarter Projects Dataset:    
+https://www.kaggle.com/kemical/kickstarter-projects
+
+### Google-Landmarks Dataset:   
+https://www.kaggle.com/google/google-landmarks-dataset
