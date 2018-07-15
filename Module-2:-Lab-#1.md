@@ -71,15 +71,15 @@ football_df.groupBy(['Countries']).count().orderBy("count", ascending=False).sho
 #### Output - 
 
 ### Query 5: Percentage Increase in the countries playing the sport
-#### Query - ------ image link
+#### Query - ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%231/Documents/query5.png)
 #### Output - 
 
 ### Query 6: Union  
-#### Query - 
+#### Query - ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%231/Documents/query6.png)
 #### Output - 
 
 ### Query 7: Joining on Host Countries  
-#### Query - 
+#### Query - ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%231/Documents/query7.png)
 #### Output - 
 
 ### Query 8: When the football winner and the cricket winner matched   
@@ -89,11 +89,11 @@ football_df.join(cricket_df, football_df['Football Winner'] == cricket_df['Crick
 #### Output - 
 
 ### Query 9: Difference in years between the 1st football world cup and the first Cricket World Cup  
-#### Query - 
+#### Query - ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%231/Documents/query9.png)
 #### Output - 
 
 ### Query 10: Number of distinct countries who have won the world cup  
-#### Query - 
+#### Query - ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%231/Documents/query10.png)
 #### Output - 
 
 
