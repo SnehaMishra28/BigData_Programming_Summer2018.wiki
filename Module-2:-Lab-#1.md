@@ -46,19 +46,27 @@ Understanding Hadoop MapReduce Algorithm and Spark Data Frames better and perfor
 
 ## Part 2.b) Perform  10  intuitive:    
 ### Query 1: Number of World Cups  
-#### Query - count = football_df.count()
+#### Query  
+count = football_df.count() 
+
 #### Output - 
 
 ### Query 2: Maximum number of world cup wins  
-#### Query - football_df.groupBy(['Winner']).count().orderBy("count", ascending=False).show(1)
+#### Query  
+football_df.groupBy(['Winner']).count().orderBy("count", ascending=False).show(1) 
+
 #### Output - 
 
-### Query 3: Most un-lucky team(country) in the history of World Cups  
-#### Query - football_df.groupBy(['Football Runners-Up']).count().orderBy("count", ascending=False).show()
+### Query 3: Most un-lucky team(country) in the history of World Cups   
+#### Query  
+football_df.groupBy(['Football Runners-Up']).count().orderBy("count", ascending=False).show() 
+
 #### Output - 
 
 ### Query 4: Most number of times a country has hosted  
-#### Query - football_df.groupBy(['Countries']).count().orderBy("count", ascending=False).show(1)
+#### Query  
+football_df.groupBy(['Countries']).count().orderBy("count", ascending=False).show(1) 
+
 #### Output - 
 
 ### Query 5: Percentage Increase in the countries playing the sport
@@ -74,7 +82,9 @@ Understanding Hadoop MapReduce Algorithm and Spark Data Frames better and perfor
 #### Output - 
 
 ### Query 8: When the football winner and the cricket winner matched   
-#### Query - football_df.join(cricket_df, football_df['Football Winner'] == cricket_df['Cricket Runner-Up']).show(1)
+#### Query  
+football_df.join(cricket_df, football_df['Football Winner'] == cricket_df['Cricket Runner-Up']).show(1)  
+
 #### Output - 
 
 ### Query 9: Difference in years between the 1st football world cup and the first Cricket World Cup  
