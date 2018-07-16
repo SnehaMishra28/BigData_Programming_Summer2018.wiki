@@ -47,7 +47,7 @@ Understanding Hadoop MapReduce Algorithm and Spark Data Frames better and perfor
 
 ## Part 2.a) Create  a Spark  DataFrame:    
 #### Query: cricket_df = spark.read.option("header", "true").csv("/Users/snehamishra/Downloads/cric.csv")  
-#### The DataFrame can be found [here](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%231/Source/cric.csv)
+#### The Cricket DataFrame can be found [here](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%231/Source/cric.csv)
 
 #### The football DataFrame can be found [here](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%231/Source/WorldCups.csv)
 
