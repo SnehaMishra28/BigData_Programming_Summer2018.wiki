@@ -13,7 +13,7 @@ Email: aditya.soman@mail.umkc.edu
 [GitHub](https://github.com/adityasomann/Big-Data-Programming)  
 
 
-YouTube Link explaining the Lab work can be found [here]()  
+YouTube Link explaining the Lab work can be found [here](https://www.youtube.com/watch?v=FodefHGkafs)  
 The report for the Lab work is  [here]()
 
 
