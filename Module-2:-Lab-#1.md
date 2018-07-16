@@ -57,14 +57,14 @@ Understanding Hadoop MapReduce Algorithm and Spark Data Frames better and perfor
 #### Cricket DataFrame:
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%231/Documents/2_7.png)
 
-## Part 2.b) Perform  10  intuitive:    
-### Query 1: Number of football World Cups  
+## Part 2.b) Perform  10  intuitive queries:    
+### Query 1: Total count of football World Cups  
 #### Query 
 count = football_df.count() 
 #### Output - 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%231/Documents/2_2.png)
 
-### Query 2: Maximum number of world cup wins  
+### Query 2: Maximum number of world cup wins by any team  
 #### Query 
 football_df.groupBy(['Winner']).count().orderBy("count", ascending=False).show(1) 
 
@@ -85,22 +85,22 @@ football_df.groupBy(['Countries']).count().orderBy("count", ascending=False).sho
 #### Output - 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%231/Documents/2_6.png)
 
-### Query 5: Percentage Increase in the countries playing the sport
+### Query 5: Percentage Increase in the countries playing the soccer
 #### Query - ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%231/Documents/query5.png)
 #### Output - 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%231/Documents/2_3.png)
 
-### Query 6: Union  
+### Query 6: Union of Football Dataframe with Cricket Dataframe   
 #### Query - ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%231/Documents/query6.png)
 #### Output - 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%231/Documents/2_8.png)
 
-### Query 7: Joining on Host Countries  
+### Query 7: Joining of Football Dataframe with Cricket Dataframe on Host Countries  
 #### Query - ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%231/Documents/query7.png)
 #### Output - 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%231/Documents/2_9.png)
 
-### Query 8: When the football winner and the cricket winner matched   
+### Query 8: When the football winner and the cricket winner were same team   
 #### Query  
 football_df.join(cricket_df, football_df['Football Winner'] == cricket_df['Cricket Runner-Up']).show(1)  
 
@@ -119,29 +119,30 @@ football_df.join(cricket_df, football_df['Football Winner'] == cricket_df['Crick
 
 
 ## Part 2.c) Perform any 5 queries in Spark RDD’s and Spark Data Frames:   
-### Query 1: Join  
+### Query 1: Join of Football Dataframe with Cricket Dataframe on Host Countries  
 #### Query - footballrdd.join(cricketrdd, "Countries").rdd.saveAsTextFile("joinop")
 #### Output - 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%231/Documents/2_9.png)
 
-### Query 2: Union  
+### Query 2: Union Football Dataframe with Cricket Dataframe   
 #### Query - footballrdd.unionAll(cricketrdd).rdd.saveAsTextFile("unionop")
 #### Output - 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%231/Documents/2_8.png)
 
-### Query 3: distinct  
+### Query 3: distinct countries that have won the Football World Cup   
 #### Query - footballrdd.unionAll(cricketrdd).rdd.saveAsTextFile("unionop")
 #### Output - 
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%231/Documents/2_12.png)
 
-### Query 4: Count  
+### Query 4: Count of Number of World Cups  
 #### Query - print(footballrdd.count())
 #### Output - 
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%231/Documents/2_2.png)
 
-
-### Query 5: Distinct Count  
+### Query 5: When the football winner and the cricket winner were same team   
 #### Query - print(footballrdd.select('Football Winner').distinct().count())
 #### Output - 
-![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%231/Documents/2_12.png)
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%231/Documents/2_10.png)
 
 
 ### Output Folder:
