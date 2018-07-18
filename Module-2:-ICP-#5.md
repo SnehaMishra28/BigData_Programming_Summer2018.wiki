@@ -40,6 +40,8 @@ Spark Streaming is an extension of the core Spark API that enables scalable, hig
 ## Part 2: Spark Streaming for TCP Socket   
     
 
+## Part 3 (Bonus): Spark Streaming for Character Frequency using TCP Socket   
+
 
 
 # References:
