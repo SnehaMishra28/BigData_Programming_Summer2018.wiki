@@ -2,3 +2,6 @@
 
 
 References:
+https://spark.apache.org/docs/2.2.0/streaming-programming-guide.html
+https://github.com/rsanchez-wsu/jfiles/wiki/Windows-10-Telnet-&-NetCat (For Netcat utility windows)
+https://www.edureka.co/blog/spark-streaming/
