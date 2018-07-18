@@ -24,7 +24,7 @@ Spark Streaming is an extension of the core Spark API that enables scalable, hig
   
 
 # Steps:
-## Part 1: 
+## Part 1: Spark Streaming 
 ### Run files.py
 
 
@@ -37,7 +37,7 @@ Spark Streaming is an extension of the core Spark API that enables scalable, hig
 
 
 
-## Part 2:   
+## Part 2: Spark Streaming for TCP Socket   
     
 
 
