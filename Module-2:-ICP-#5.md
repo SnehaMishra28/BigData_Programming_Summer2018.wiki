@@ -17,7 +17,10 @@ Spark Streaming is an extension of the core Spark API that enables scalable, hig
 
 
 # Features   
-   
+1. Spark Streaming 
+1. Log File Generation and running Results   
+1. Spark word count program of Spark Streaming received from a data server listening on a TCP socket
+1. Use Netcat utility
   
 
 # Steps:
