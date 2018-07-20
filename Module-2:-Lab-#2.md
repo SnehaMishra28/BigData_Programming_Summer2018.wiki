@@ -44,6 +44,21 @@ Understanding Spark Classification, Spark Streaming and Spark Graphx.
     
 
 # References:  
-
+1. https://www.linkedin.com/pulse/apache-spark-streaming-twitter-python-laurent-weichberger/
+1. https://github.com/stefanobaghino/spark-twitter-stream-example
 
 ## Data-sets provided:
+1. Absenteeism at work:  
+https://archive.ics.uci.edu/ml/datasets/Absenteeism+at+work  
+
+1. Immunotherapy Dataset:  
+https://archive.ics.uci.edu/ml/datasets/Immunotherapy+Dataset 
+
+1. Nashville-meetup Dataset:  
+https://www.kaggle.com/stkbailey/nashville-meetup 
+
+1. Word Game Dataset:  
+https://www.kaggle.com/anneloes/wordgame 
+
+1. Cyber Crime Motive:   
+https://www.kaggle.com/sunilkumarsv/indiacybercrimestats2013
