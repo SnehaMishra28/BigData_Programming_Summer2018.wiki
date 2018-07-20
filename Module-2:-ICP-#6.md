@@ -17,10 +17,10 @@ Understanding of Apache Spark MLIB. MLlib is Apache Spark's scalable machine lea
 
 
 # Features   
-1. Spark Streaming 
-1. Log File Generation and running Results   
-1. Spark word count program of Spark Streaming received from a data server listening on a TCP socket
-1. Use Netcat utility
+Use of Algorithms such as:
+* Naïve Bayes 
+* Decision Tee 
+* Random Tree
   
 
 # Steps:
