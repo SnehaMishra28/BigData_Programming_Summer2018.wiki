@@ -1,3 +1,4 @@
+Welcome!!  
 This is the landing page of the Big Data_Programming Summer 2018 Course!
 This course has some In class (peer) programming as well as lab assignments. Click on these (----->)   
 links to access to those in class projects as well as lab assignments.
