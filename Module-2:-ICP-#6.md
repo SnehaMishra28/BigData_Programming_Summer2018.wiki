@@ -42,3 +42,18 @@ Use of Algorithms such as:
 
 
 # References:
+
+# Datasets provided are:   
+1. Clustering:  
+https://archive.ics.uci.edu/ml/datasets/Acute+Inflammations
+https://archive.ics.uci.edu/ml/datasets/Adult
+
+1. Classification:  
+https://archive.ics.uci.edu/ml/datasets/Diabetes+130-US+hospitals+for+years+1999-2008
+https://archive.ics.uci.edu/ml/datasets/Diabetes+130-US+hospitals+for+years+1999-2008
+
+1. Regression:  
+https://archive.ics.uci.edu/ml/datasets/Automobile
+
+1. Recommendation:   
+https://www.kaggle.com/shivendra91/recommendation-als/data
