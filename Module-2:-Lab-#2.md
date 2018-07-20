@@ -19,11 +19,16 @@ The code for this lab work can be found [here]()
 
 
 # Objective  
-Understanding Spark Classification, Spark Streaming, Spark Graphx, Spark SQL.    
+Understanding Spark Classification, Spark Streaming and Spark Graphx.    
 
 
 # Features   
-  
+1. Use of Classification Algorithms such as Naïve Bayes, Decision Tree, Random Forest for attribute classification.   
+1. Report the Confusion matrix, Accuracy based on FMeasure, Precision & Recall for all the algorithms.   
+1. Reason why one of algorithms out performs the rest.   
+1. Perform Word-Count on Twitter Streaming Data using Spark.   
+1. Perform Page Rank on given Dataset.   
+1. State importance of using graphx on the chosen dataset.
   
 
 # Steps:  
