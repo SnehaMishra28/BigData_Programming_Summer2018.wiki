@@ -13,7 +13,7 @@ Email: aditya.soman@mail.umkc.edu
 [GitHub](https://github.com/adityasomann/Big-Data-Programming)  
 
 # Objective  
-Spark Streaming is an extension of the core Spark API that enables scalable, high-throughput, fault-tolerant stream processing of live data streams. Spark Streaming provides a high-level abstraction called discretized stream or DStream, which represents a continuous stream of data.
+Understanding of Apache Spark MLIB. MLlib is Apache Spark's scalable machine learning library, with APIs in Java, Scala, Python, and R. Basic understanding of Clustering, Classification, Regression and Recommendation.  
 
 
 # Features   
@@ -24,7 +24,7 @@ Spark Streaming is an extension of the core Spark API that enables scalable, hig
   
 
 # Steps:
-## Part 1: Spark Streaming 
+## Part 1: Clustering  
 ### Run files.py
 
 
@@ -37,10 +37,13 @@ Spark Streaming is an extension of the core Spark API that enables scalable, hig
 
 
 
-## Part 2: Spark Streaming for TCP Socket   
+## Part 2: Classification   
+
+
+## Part 3: Regression  
     
 
-## Part 3 (Bonus): Spark Streaming for Character Frequency using TCP Socket   
+## Part 4 (Bonus): Recommendation   
 
 
 
