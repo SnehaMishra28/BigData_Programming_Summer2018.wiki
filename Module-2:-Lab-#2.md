@@ -37,7 +37,7 @@ Understanding Spark Classification, Spark Streaming and Spark Graphx Task.
 This task contains working on 3 algorithms namely:
 ### 1. Naïve Bayes:    
 It is a classification technique based on Bayes’ theorem. Naïve Bayes classifier assumes that the presence of a particular feature in a class is unrelated to the presence of any other feature.   
-#### Code for the Algorithm:   
+#### Code for the Algorithm: (Split is 60% - 40%)   
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/1Code1.png)
 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/1Code2.png)
@@ -48,7 +48,7 @@ It is a classification technique based on Bayes’ theorem. Naïve Bayes classif
 
 
 ### 2. Decision Tree:    
-#### Code for the Algorithm:   
+#### Code for the Algorithm: (Split is 70% - 30%)   
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/2Code.png)
 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/2Code2.png)
@@ -59,7 +59,7 @@ It is a classification technique based on Bayes’ theorem. Naïve Bayes classif
 
 
 ### 3. Random Tree:    
-#### Code for the Algorithm:   
+#### Code for the Algorithm: (Split is 70% - 30%)   
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/3Code.png)
 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/3Code2.png)
@@ -79,7 +79,8 @@ In this task we perform Word-Count on Twitter Streaming Data using Spark. First 
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/5Out1.png)
 
 
-#### Stream Twitter data code:
+#### Stream Twitter data code:  
+Here we used a 5 seconds window to scan the tweets.
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/4Code.png)
 
 
