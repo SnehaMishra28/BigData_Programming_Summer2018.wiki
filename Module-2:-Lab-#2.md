@@ -70,6 +70,8 @@ It is a classification technique based on Bayes’ theorem. Naïve Bayes classif
 
 
 ### State the reasons on why one of algorithms out performs the rest:   
+The results indicate that the classification accuracy comparison between Naïve Bayes, Random Forest and Decision Trees that Decision Tree has got the highest average accuracy value than the 
+Naïve Bayes and Random Forest but the difference is not statistically significant.
 
 
 ## Part 2: Spark Streaming Task 
