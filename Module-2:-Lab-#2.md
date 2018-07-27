@@ -14,7 +14,7 @@ Email: as9f3@mail.umkc.edu
 
 
 YouTube Link explaining the Lab work can be found [here](https://www.youtube.com/watch?v=S63bc4O5HhA&feature=youtu.be)  
-The report for the Lab work is  [here]()  
+The report for the Lab work is  [here](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/Module%202%20Lab2%20Report.docx)  
 The source code for this lab work can be found [here](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/tree/master/Lab/Mod2-Lab%232/Source/Mod2_Lab4_Source)  
 The available datasets formats can be found [here](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/tree/master/Lab/Mod2-Lab%232/Source/Dataset)
 
