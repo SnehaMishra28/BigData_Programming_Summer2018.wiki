@@ -68,6 +68,10 @@ It is a classification technique based on Bayes’ theorem. Naïve Bayes classif
 #### Output after running the Algorithm:    
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/3Out.png)
 
+
+### State the reasons on why one of algorithms out performs the rest:   
+
+
 ## Part 2: Spark Streaming Task 
 In this task we perform Word-Count on Twitter Streaming Data using Spark. First we get the Twitter data and then we stream it.
 #### Collecting Tweets code:
@@ -98,6 +102,7 @@ In this task we perform Page Rank.
 # References:  
 1. https://www.linkedin.com/pulse/apache-spark-streaming-twitter-python-laurent-weichberger/
 1. https://github.com/stefanobaghino/spark-twitter-stream-example
+1. https://www.researchgate.net/publication/318056374_Comparison_of_Naive_Bayes_Random_Forest_Decision_Tree_Support_Vector_Machines_and_Logistic_Regression_Classifiers_for_Text_Reviews_Classification
 
 ## Data-sets provided:
 1. Absenteeism at work:  
