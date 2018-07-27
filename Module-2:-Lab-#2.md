@@ -9,7 +9,7 @@ Email: smccr@mail.umkc.edu
 Technical Partner:  
 Name: Aditya Soman  
 Class ID: 19  
-Email: aditya.soman@mail.umkc.edu  
+Email: as9f3@mail.umkc.edu  
 [GitHub](https://github.com/adityasomann/Big-Data-Programming)  
 
 
