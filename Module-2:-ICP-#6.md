@@ -75,9 +75,9 @@ It is a classification technique based on Bayes’ theorem. Naïve Bayes classif
 
 
 # References:  
-http://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html 
-https://stackoverflow.com/questions/17412439/how-to-split-data-into-trainset-and-testset-randomly
-https://spark.apache.org/docs/1.1.0/api/python/pyspark.mllib.linalg.SparseVector-class.html
+1. http://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html 
+1. https://stackoverflow.com/questions/17412439/how-to-split-data-into-trainset-and-testset-randomly
+1. https://spark.apache.org/docs/1.1.0/api/python/pyspark.mllib.linalg.SparseVector-class.html
 
 
 ## Datasets provided are:   
