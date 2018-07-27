@@ -35,7 +35,7 @@ Understanding Spark Classification, Spark Streaming and Spark Graphx Task.
 # Steps:  
 ## Part 1: Spark Classification Task   
 This task contains working on 3 algorithms namely:
-1. ### Naïve Bayes:    
+### 1. Naïve Bayes:    
 It is a classification technique based on Bayes’ theorem. Naïve Bayes classifier assumes that the presence of a particular feature in a class is unrelated to the presence of any other feature.   
 #### Code for the Algorithm:   
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/1Code1.png)
@@ -47,7 +47,7 @@ It is a classification technique based on Bayes’ theorem. Naïve Bayes classif
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/1Out.png)
 
 
-1. ### Decision Tree:    
+### 2. Decision Tree:    
 #### Code for the Algorithm:   
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/2Code.png)
 
@@ -58,7 +58,7 @@ It is a classification technique based on Bayes’ theorem. Naïve Bayes classif
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/2Out.png)
 
 
-1. ### Random Tree:    
+### 3. Random Tree:    
 #### Code for the Algorithm:   
 ![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/3Code.png)
 
