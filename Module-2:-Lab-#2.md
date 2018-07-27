@@ -19,7 +19,7 @@ The source code for this lab work can be found [here](https://github.com/SnehaMi
 
 
 # Objective  
-Understanding Spark Classification and Spark Streaming.    
+Understanding Spark Classification, Spark Streaming and Spark Graphx Task.    
 
 
 # Features   
@@ -33,6 +33,12 @@ Understanding Spark Classification and Spark Streaming.
 
 # Steps:  
 ## Part 1: Spark Classification Task   
+This task contains working on 3 algorithms namely:
+1. ### Naïve Bayes: It is a classification technique based on Bayes’ theorem. Naïve Bayes classifier assumes that the presence of a particular feature in a class is unrelated to the presence of any other feature.   
+
+1. ### Decision Tree: 
+
+1. ### Random Tree: 
 
 
 ## Part 2: Spark Streaming Task 
