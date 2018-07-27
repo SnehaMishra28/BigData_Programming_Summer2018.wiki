@@ -31,7 +31,40 @@ Use of Algorithms such as:
 ## Part 1: Clustering  
 
 
-## Part 2: Classification   
+## Part 2: Classification     
+This task contains working on 3 algorithms namely:
+### 1. Naïve Bayes:    
+It is a classification technique based on Bayes’ theorem. Naïve Bayes classifier assumes that the presence of a particular feature in a class is unrelated to the presence of any other feature.   
+#### Code for the Algorithm:   
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/1Code1.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/1Code2.png)
+
+
+#### Output after running the Algorithm:    
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/1Out.png)
+
+
+### 2. Decision Tree:    
+#### Code for the Algorithm:   
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/2Code.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/2Code2.png)
+
+
+#### Output after running the Algorithm:    
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/2Out.png)
+
+
+### 3. Random Tree:    
+#### Code for the Algorithm:   
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/3Code.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/3Code2.png)
+
+
+#### Output after running the Algorithm:    
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/3Out.png) 
 
 
 ## Part 3: Regression  
