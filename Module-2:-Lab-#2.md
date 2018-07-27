@@ -13,13 +13,13 @@ Email: aditya.soman@mail.umkc.edu
 [GitHub](https://github.com/adityasomann/Big-Data-Programming)  
 
 
-YouTube Link explaining the Lab work can be found [here]()  
+YouTube Link explaining the Lab work can be found [here](https://www.youtube.com/watch?v=S63bc4O5HhA&feature=youtu.be)  
 The report for the Lab work is  [here]()  
-The code for this lab work can be found [here]()
+The source code for this lab work can be found [here](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/tree/master/Lab/Mod2-Lab%232/Source/Mod2_Lab4_Source)
 
 
 # Objective  
-Understanding Spark Classification, Spark Streaming and Spark Graphx.    
+Understanding Spark Classification and Spark Streaming.    
 
 
 # Features   
