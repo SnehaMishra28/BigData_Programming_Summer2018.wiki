@@ -15,7 +15,8 @@ Email: aditya.soman@mail.umkc.edu
 
 YouTube Link explaining the Lab work can be found [here](https://www.youtube.com/watch?v=S63bc4O5HhA&feature=youtu.be)  
 The report for the Lab work is  [here]()  
-The source code for this lab work can be found [here](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/tree/master/Lab/Mod2-Lab%232/Source/Mod2_Lab4_Source)
+The source code for this lab work can be found [here](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/tree/master/Lab/Mod2-Lab%232/Source/Mod2_Lab4_Source)  
+The available datasets formats can be found [here](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/tree/master/Lab/Mod2-Lab%232/Source/Dataset)
 
 
 # Objective  
@@ -34,18 +35,62 @@ Understanding Spark Classification, Spark Streaming and Spark Graphx Task.
 # Steps:  
 ## Part 1: Spark Classification Task   
 This task contains working on 3 algorithms namely:
-1. ### Naïve Bayes: It is a classification technique based on Bayes’ theorem. Naïve Bayes classifier assumes that the presence of a particular feature in a class is unrelated to the presence of any other feature.   
+1. ### Naïve Bayes:    
+It is a classification technique based on Bayes’ theorem. Naïve Bayes classifier assumes that the presence of a particular feature in a class is unrelated to the presence of any other feature.   
+#### Code for the Algorithm:   
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/1Code1.png)
 
-1. ### Decision Tree: 
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/1Code2.png)
 
-1. ### Random Tree: 
 
+#### Output after running the Algorithm:    
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/1Out.png)
+
+
+1. ### Decision Tree:    
+#### Code for the Algorithm:   
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/2Code.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/2Code2.png)
+
+
+#### Output after running the Algorithm:    
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/2Out.png)
+
+
+1. ### Random Tree:    
+#### Code for the Algorithm:   
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/3Code.png)
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/3Code2.png)
+
+
+#### Output after running the Algorithm:    
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/3Out.png)
 
 ## Part 2: Spark Streaming Task 
+In this task we perform Word-Count on Twitter Streaming Data using Spark. First we get the Twitter data and then we stream it.
+#### Collecting Tweets code:
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/5Code.png) 
 
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/5Code2.png)
+
+#### Output of Collecting Tweets code:
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/5Out1.png)
+
+
+#### Stream Twitter data code:
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/4Code.png)
+
+
+#### Output of the Twitter Streaming data:
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/4Out1.png) 
+
+![](https://github.com/SnehaMishra28/BigData_Programming_Summer2018/blob/master/Lab/Mod2-Lab%232/Documents/4Out2.png)
 
 
 ## Part 3: Spark Graphx Task 
+In this task we perform Page Rank.   
 
     
 
